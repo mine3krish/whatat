@@ -1,0 +1,9 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_auth/whatat.pid
+.wwebjs_auth/login-qr.png
+.wwebjs_cache/
+dist/
+build/
+*.log
+.DS_Store
